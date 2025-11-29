@@ -1,0 +1,26 @@
+[
+        {
+            "number": "10",
+            "suffix": "",
+            "label": "YEARS",
+            "description": "WORKING WITH UTILITY BILLS"
+        },
+        {
+            "number": "9",
+            "suffix": "B",
+            "label": "TAKA",
+            "description": "PROCESSED IN TAKA"
+        },
+        {
+            "number": "50",
+            "suffix": "",
+            "label": "DISTRICT",
+            "description": "SERVED IN BILL PROCESSING"
+        },
+        {
+            "number": "5",
+            "suffix": "M",
+            "label": "CLIENTS",
+            "description": "SERVED IN LOWEST TIME MANAGEMENT"
+        }
+    ]

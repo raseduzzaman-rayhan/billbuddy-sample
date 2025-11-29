@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "title": "Electricity Bill Payment",
+        "subtitle": "Pay your electricity bills online securely without standing in long queues.",
+        "image": "https://i.ibb.co.com/yF9zYsKb/background-img-1.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Water Bill Management",
+        "subtitle": "Manage and clear your monthly water bills with just a few clicks.",
+        "image": "https://i.ibb.co.com/Kz0ZQmzf/background-img-2.jpg"
+    },
+    {
+        "id": 3,
+        "title": "Gas Bill Tracking",
+        "subtitle": "Track and pay your gas bills instantly from your dashboard.",
+        "image": "https://i.ibb.co.com/pCVdjg3/background-img-3.jpg"
+    },
+    {
+        "id": 4,
+        "title": "Internet Bill Payment",
+        "subtitle": "Pay your broadband or Wi-Fi bills faster than ever before.",
+        "image": "https://i.ibb.co.com/DH85yJnD/background-img-4.jpg"
+    },
+    {
+        "id": 5,
+        "title": "Mobile Recharge",
+        "subtitle": "Recharge any operator's prepaid or postpaid number instantly.",
+        "image": "https://i.ibb.co.com/fVTm9g2J/background-img-5.jpg"
+    },
+    {
+        "id": 6,
+        "title": "Credit Card Payment",
+        "subtitle": "Clear your monthly credit card bills safely and on time.",
+        "image": "https://i.ibb.co.com/RpnMF0dM/background-img-6.jpg"
+    },
+    {
+        "id": 7,
+        "title": "Bill Reminder Alerts",
+        "subtitle": "Receive automatic notifications before your bill due dates.",
+        "image": "https://i.ibb.co.com/bM59kjrV/background-img-7.jpg"
+    },
+    {
+        "id": 8,
+        "title": "Download Payment Receipts",
+        "subtitle": "Keep a digital record of every bill payment for future reference.",
+        "image": "https://i.ibb.co.com/G3B3Sp4D/background-img-8.jpg"
+    },
+    {
+        "id": 9,
+        "title": "Download Payment Receipts",
+        "subtitle": "Keep a digital record of every bill payment for future reference.",
+        "image": "https://i.ibb.co.com/GfczPy0T/41961-3-min.jpg"
+    }
+]
